@@ -15,10 +15,10 @@
         "station_id": "IBRIND44",
         "neighborhood": "Brindisi",
         "temp_max": 13.1,
-        "temp_min": 13.1,
-        "humidity": 80.0,
+        "temp_min": 10.9,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -35,9 +35,9 @@
         "neighborhood": "Betlemme",
         "temp_max": 13.6,
         "temp_min": 13.6,
-        "humidity": 84.0,
+        "humidity": 72.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -53,10 +53,10 @@
         "station_id": "IBRIND60",
         "neighborhood": "Materdomini",
         "temp_max": 14.2,
-        "temp_min": 14.2,
-        "humidity": 87.0,
+        "temp_min": 13.9,
+        "humidity": 74.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -72,10 +72,10 @@
         "station_id": "IBRIND47",
         "neighborhood": "Brindisi",
         "temp_max": 13.1,
-        "temp_min": 13.1,
-        "humidity": 81.0,
+        "temp_min": 10.7,
+        "humidity": 86.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -94,7 +94,7 @@
         "temp_min": 14.4,
         "humidity": 93.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -110,10 +110,10 @@
         "station_id": "ISANPI44",
         "neighborhood": "San Pietro Vernotico",
         "temp_max": 10.9,
-        "temp_min": 10.9,
+        "temp_min": 10.5,
         "humidity": 87.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -132,7 +132,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -148,10 +148,10 @@
         "station_id": "IBRIND72",
         "neighborhood": "Brindisi",
         "temp_max": 12.6,
-        "temp_min": 12.6,
-        "humidity": 80.0,
+        "temp_min": 10.5,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -166,11 +166,11 @@
       "properties": {
         "station_id": "IPUGLIAL9",
         "neighborhood": "LATIANO",
-        "temp_max": 9.7,
+        "temp_max": 10.3,
         "temp_min": 9.7,
-        "humidity": 92.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "humidity": 86.0,
+        "precip_final": 0.25,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -186,10 +186,10 @@
         "station_id": "ISANVI152",
         "neighborhood": "San Vito dei Normanni",
         "temp_max": 10.4,
-        "temp_min": 10.4,
-        "humidity": 92.0,
+        "temp_min": 10.3,
+        "humidity": 90.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -205,10 +205,10 @@
         "station_id": "ICAROV30",
         "neighborhood": "Carovigno",
         "temp_max": 12.1,
-        "temp_min": 12.1,
-        "humidity": 80.0,
+        "temp_min": 10.0,
+        "humidity": 86.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -224,10 +224,10 @@
         "station_id": "IBRIND35",
         "neighborhood": "Brindisi",
         "temp_max": 13.4,
-        "temp_min": 13.4,
-        "humidity": 81.0,
+        "temp_min": 13.2,
+        "humidity": 82.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -243,10 +243,10 @@
         "station_id": "IPUGLIAB15",
         "neighborhood": "Brindisi Sant'Elia",
         "temp_max": 12.5,
-        "temp_min": 12.5,
-        "humidity": 80.0,
+        "temp_min": 10.5,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -261,11 +261,11 @@
       "properties": {
         "station_id": "ICAROV6",
         "neighborhood": "Carovigno",
-        "temp_max": null,
-        "temp_min": null,
-        "humidity": null,
+        "temp_max": 9.9,
+        "temp_min": 9.9,
+        "humidity": 87.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -280,11 +280,11 @@
       "properties": {
         "station_id": "IOSTUN15",
         "neighborhood": "Ostuni",
-        "temp_max": 10.0,
+        "temp_max": 10.1,
         "temp_min": 10.0,
-        "humidity": 94.0,
+        "humidity": 88.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -300,10 +300,10 @@
         "station_id": "IOSTUN25",
         "neighborhood": "Costa Merlata",
         "temp_max": 13.8,
-        "temp_min": 13.8,
-        "humidity": 76.0,
+        "temp_min": 10.7,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -319,10 +319,10 @@
         "station_id": "IBRINDIS4",
         "neighborhood": "Carovigno, Via Belvedere",
         "temp_max": 10.0,
-        "temp_min": 10.0,
+        "temp_min": 9.3,
         "humidity": 87.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -339,9 +339,9 @@
         "neighborhood": "Carovigno",
         "temp_max": 9.8,
         "temp_min": 9.8,
-        "humidity": 86.0,
+        "humidity": 81.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -356,11 +356,11 @@
       "properties": {
         "station_id": "ISANDO87",
         "neighborhood": "San Donaci",
-        "temp_max": 9.9,
+        "temp_max": 10.5,
         "temp_min": 9.9,
-        "humidity": 85.0,
+        "humidity": 81.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -379,7 +379,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -394,11 +394,11 @@
       "properties": {
         "station_id": "ISANPA46",
         "neighborhood": "San Pancrazio Salentino",
-        "temp_max": 9.0,
+        "temp_max": 11.4,
         "temp_min": 9.0,
-        "humidity": 92.0,
+        "humidity": 80.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -413,11 +413,30 @@
       "properties": {
         "station_id": "ISANPA27",
         "neighborhood": "San Pancrazio Salentino",
-        "temp_max": 8.1,
+        "temp_max": 10.8,
         "temp_min": 8.1,
-        "humidity": 95.0,
+        "humidity": 87.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.731,
+          40.435
+        ]
+      },
+      "properties": {
+        "station_id": "IERCHI6",
+        "neighborhood": "Erchie",
+        "temp_max": 11.0,
+        "temp_min": 11.0,
+        "humidity": 81.0,
+        "precip_final": 0.0,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -432,11 +451,11 @@
       "properties": {
         "station_id": "IORIA40",
         "neighborhood": "Oria",
-        "temp_max": 9.0,
+        "temp_max": 10.1,
         "temp_min": 9.0,
-        "humidity": 92.0,
+        "humidity": 82.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -455,7 +474,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -470,11 +489,11 @@
       "properties": {
         "station_id": "IFRANC108",
         "neighborhood": "Francavilla Fontana",
-        "temp_max": 10.0,
+        "temp_max": 10.3,
         "temp_min": 10.0,
-        "humidity": 99.0,
+        "humidity": 95.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -489,11 +508,11 @@
       "properties": {
         "station_id": "IFRANC86",
         "neighborhood": "Francavilla Fontana",
-        "temp_max": 9.8,
+        "temp_max": 10.0,
         "temp_min": 9.8,
-        "humidity": 89.0,
+        "humidity": 84.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -508,11 +527,11 @@
       "properties": {
         "station_id": "IFRANC38",
         "neighborhood": "Francavilla Fontana",
-        "temp_max": 9.1,
+        "temp_max": 10.1,
         "temp_min": 9.1,
-        "humidity": 92.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "humidity": 82.0,
+        "precip_final": 0.25,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -527,11 +546,11 @@
       "properties": {
         "station_id": "IFRANC101",
         "neighborhood": "Francavilla Fontana",
-        "temp_max": 8.5,
+        "temp_max": 10.6,
         "temp_min": 8.5,
-        "humidity": 94.0,
+        "humidity": 82.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -546,11 +565,11 @@
       "properties": {
         "station_id": "IFRANC80",
         "neighborhood": "Francavilla Fontana",
-        "temp_max": 9.7,
+        "temp_max": 10.3,
         "temp_min": 9.7,
-        "humidity": 89.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "humidity": 82.0,
+        "precip_final": 0.3,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -567,9 +586,9 @@
         "neighborhood": "Squinzano",
         "temp_max": 10.2,
         "temp_min": 10.2,
-        "humidity": 90.0,
+        "humidity": 88.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -584,11 +603,11 @@
       "properties": {
         "station_id": "ITREPU3",
         "neighborhood": "Trepuzzi",
-        "temp_max": 10.0,
+        "temp_max": 10.6,
         "temp_min": 10.0,
-        "humidity": 92.0,
+        "humidity": 88.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -603,11 +622,11 @@
       "properties": {
         "station_id": "ISAVA9",
         "neighborhood": "Sava",
-        "temp_max": 9.8,
+        "temp_max": 10.7,
         "temp_min": 9.8,
-        "humidity": 92.0,
+        "humidity": 83.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -623,10 +642,10 @@
         "station_id": "ICEGLI7",
         "neighborhood": "Ceglie Messapica",
         "temp_max": 8.8,
-        "temp_min": 8.8,
-        "humidity": 88.0,
+        "temp_min": 8.6,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -643,9 +662,9 @@
         "neighborhood": "Merine",
         "temp_max": 11.1,
         "temp_min": 11.1,
-        "humidity": 91.0,
+        "humidity": 89.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -660,11 +679,11 @@
       "properties": {
         "station_id": "IPGLECCE3",
         "neighborhood": "iw7dks",
-        "temp_max": 10.4,
+        "temp_max": 11.1,
         "temp_min": 10.4,
-        "humidity": 83.0,
+        "humidity": 81.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -679,11 +698,11 @@
       "properties": {
         "station_id": "ILECCE79",
         "neighborhood": "Lecce",
-        "temp_max": 10.5,
+        "temp_max": 11.5,
         "temp_min": 10.5,
-        "humidity": 86.0,
+        "humidity": 83.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -702,7 +721,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -718,10 +737,10 @@
         "station_id": "ILECCE78",
         "neighborhood": "Lecce",
         "temp_max": 11.9,
-        "temp_min": 11.9,
+        "temp_min": 11.4,
         "humidity": 86.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -737,29 +756,10 @@
         "station_id": "ILECCE71",
         "neighborhood": "Torre Rinalda",
         "temp_max": 14.3,
-        "temp_min": 14.3,
-        "humidity": 83.0,
+        "temp_min": 13.7,
+        "humidity": 76.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          17.562631,
-          40.693948
-        ]
-      },
-      "properties": {
-        "station_id": "IOSTUN23",
-        "neighborhood": "Ostuni",
-        "temp_max": 9.6,
-        "temp_min": 9.6,
-        "humidity": 90.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -778,7 +778,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -793,11 +793,11 @@
       "properties": {
         "station_id": "INARD15",
         "neighborhood": "Nardò",
-        "temp_max": 9.2,
+        "temp_max": 10.3,
         "temp_min": 9.2,
-        "humidity": 90.0,
+        "humidity": 88.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -812,11 +812,11 @@
       "properties": {
         "station_id": "IGALAT16",
         "neighborhood": "Galatina",
-        "temp_max": 8.4,
+        "temp_max": 10.3,
         "temp_min": 8.4,
-        "humidity": 93.0,
+        "humidity": 88.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -831,11 +831,11 @@
       "properties": {
         "station_id": "IPORTO179",
         "neighborhood": "Porto Cesareo",
-        "temp_max": 9.5,
+        "temp_max": 10.6,
         "temp_min": 9.5,
-        "humidity": 93.0,
+        "humidity": 86.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -850,11 +850,11 @@
       "properties": {
         "station_id": "IPUGLIAT20",
         "neighborhood": "TorredellOrsoMeteo",
-        "temp_max": 13.0,
+        "temp_max": 13.3,
         "temp_min": 13.0,
-        "humidity": 81.0,
+        "humidity": 78.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -869,11 +869,11 @@
       "properties": {
         "station_id": "IOTRAN11",
         "neighborhood": "Otranto",
-        "temp_max": 11.8,
+        "temp_max": 12.0,
         "temp_min": 11.8,
-        "humidity": 87.0,
+        "humidity": 82.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -888,11 +888,11 @@
       "properties": {
         "station_id": "ICASTR210",
         "neighborhood": "Castrignano de' Greci",
-        "temp_max": 7.2,
+        "temp_max": 10.0,
         "temp_min": 7.2,
-        "humidity": 99.0,
+        "humidity": 98.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -907,11 +907,11 @@
       "properties": {
         "station_id": "ICOLLE90",
         "neighborhood": "Collepasso",
-        "temp_max": 8.6,
+        "temp_max": 9.6,
         "temp_min": 8.6,
-        "humidity": 97.0,
+        "humidity": 94.0,
         "precip_final": 0.25,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -930,7 +930,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -949,7 +949,7 @@
         "temp_min": null,
         "humidity": null,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -964,11 +964,11 @@
       "properties": {
         "station_id": "ITAVIA1",
         "neighborhood": "Marina di Mancaversa-Giannelli",
-        "temp_max": 9.3,
+        "temp_max": 9.9,
         "temp_min": 9.3,
-        "humidity": 96.0,
+        "humidity": 93.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -984,10 +984,10 @@
         "station_id": "ICASTRIG2",
         "neighborhood": "GIULIANO DI LECCE",
         "temp_max": 10.6,
-        "temp_min": 10.6,
-        "humidity": 82.0,
+        "temp_min": 10.0,
+        "humidity": 84.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1002,11 +1002,11 @@
       "properties": {
         "station_id": "IOTRAN18",
         "neighborhood": "Porto Badisco",
-        "temp_max": 11.0,
+        "temp_max": 11.2,
         "temp_min": 11.0,
         "humidity": 90.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1022,10 +1022,10 @@
         "station_id": "IPAT1",
         "neighborhood": "Marina San Gregorio",
         "temp_max": 11.1,
-        "temp_min": 11.1,
-        "humidity": 90.0,
+        "temp_min": 10.8,
+        "humidity": 91.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1041,10 +1041,10 @@
         "station_id": "ICORAT5",
         "neighborhood": "Corato",
         "temp_max": 6.8,
-        "temp_min": 6.8,
+        "temp_min": 6.1,
         "humidity": 99.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1060,10 +1060,10 @@
         "station_id": "IBARITER1",
         "neighborhood": "Terlizzi (Via Einaudi)",
         "temp_max": 7.8,
-        "temp_min": 7.8,
+        "temp_min": 7.7,
         "humidity": 90.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1078,11 +1078,11 @@
       "properties": {
         "station_id": "IBARI61",
         "neighborhood": "Bari",
-        "temp_max": 9.0,
+        "temp_max": 9.3,
         "temp_min": 9.0,
-        "humidity": 88.0,
+        "humidity": 85.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1098,10 +1098,10 @@
         "station_id": "IPUTIG1",
         "neighborhood": "Putignano",
         "temp_max": 6.9,
-        "temp_min": 6.9,
+        "temp_min": 6.2,
         "humidity": 99.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "precip_final": 0.25,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1116,11 +1116,11 @@
       "properties": {
         "station_id": "IMONOP19",
         "neighborhood": "Monopoli",
-        "temp_max": 10.7,
+        "temp_max": 11.1,
         "temp_min": 10.7,
-        "humidity": 87.0,
+        "humidity": 81.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1135,11 +1135,11 @@
       "properties": {
         "station_id": "IGRAVI20",
         "neighborhood": "Gravina in Puglia",
-        "temp_max": 5.6,
+        "temp_max": 5.9,
         "temp_min": 5.6,
-        "humidity": 94.0,
+        "humidity": 93.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1155,10 +1155,10 @@
         "station_id": "IMARTINA5",
         "neighborhood": "Martina Franca città",
         "temp_max": 7.4,
-        "temp_min": 7.4,
-        "humidity": 78.0,
+        "temp_min": 7.0,
+        "humidity": 75.0,
         "precip_final": 5.33,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1174,10 +1174,10 @@
         "station_id": "IALBEROB3",
         "neighborhood": "Alberobello, Monte Pasubio, famous for trulli, Unesco",
         "temp_max": 7.3,
-        "temp_min": 7.3,
-        "humidity": 88.0,
-        "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "temp_min": 6.9,
+        "humidity": 89.0,
+        "precip_final": 0.25,
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1193,10 +1193,10 @@
         "station_id": "IMONOP35",
         "neighborhood": "Monopoli",
         "temp_max": 7.8,
-        "temp_min": 7.8,
-        "humidity": 95.0,
+        "temp_min": 7.4,
+        "humidity": 93.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1212,10 +1212,10 @@
         "station_id": "IFASANO9",
         "neighborhood": "Fasano",
         "temp_max": 7.5,
-        "temp_min": 7.5,
-        "humidity": 96.0,
+        "temp_min": 6.9,
+        "humidity": 95.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1230,11 +1230,11 @@
       "properties": {
         "station_id": "IMONOP42",
         "neighborhood": "Zingarello",
-        "temp_max": 7.4,
+        "temp_max": 7.7,
         "temp_min": 7.4,
-        "humidity": 95.0,
+        "humidity": 91.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1250,10 +1250,10 @@
         "station_id": "ILOCOR5",
         "neighborhood": "Locorotondo",
         "temp_max": 8.1,
-        "temp_min": 8.1,
-        "humidity": 93.0,
+        "temp_min": 7.4,
+        "humidity": 92.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1268,11 +1268,11 @@
       "properties": {
         "station_id": "ITARAN92",
         "neighborhood": "Taranto",
-        "temp_max": 10.8,
+        "temp_max": 11.1,
         "temp_min": 10.8,
-        "humidity": 82.0,
+        "humidity": 75.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1287,11 +1287,11 @@
       "properties": {
         "station_id": "IPOLICOR2",
         "neighborhood": "IIS Fermi - Policoro (MT)",
-        "temp_max": 9.8,
+        "temp_max": 10.1,
         "temp_min": 9.8,
-        "humidity": 83.0,
+        "humidity": 79.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1306,11 +1306,11 @@
       "properties": {
         "station_id": "IMATERA7",
         "neighborhood": "Matera - Ecopolis",
-        "temp_max": 6.5,
+        "temp_max": 7.7,
         "temp_min": 6.5,
-        "humidity": 92.0,
+        "humidity": 90.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     },
     {
@@ -1325,11 +1325,11 @@
       "properties": {
         "station_id": "INOVAS14",
         "neighborhood": "Nova Siri",
-        "temp_max": 8.0,
+        "temp_max": 9.0,
         "temp_min": 8.0,
-        "humidity": 78.0,
+        "humidity": 67.0,
         "precip_final": 0.0,
-        "archived_at": "2026-12-24 00:57:46"
+        "archived_at": "2026-12-24 07:18:04"
       }
     }
   ]
